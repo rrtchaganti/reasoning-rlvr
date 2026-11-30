@@ -112,3 +112,63 @@ goes to the user for reading before the next depends on it.
 
 No new experiment beyond EXP-024. EXP-018, EXP-010i and EXP-014c stay pre-registered and unrun.
 DPO, distillation and serving stay dropped (`docs/plan-after-phase-4.md` section 4).
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-000 | Experiment, phase 0: Harness self-consistency: three identical greedy evals agree (status: done). Entry in `experiments.md`. |
+| EXP-001 | Experiment, phase 1: Base-model greedy baselines against the Qwen3 technical report (status: done). Entry in `experiments.md`. |
+| EXP-010i | Experiment, phase 3 debt: Matched-incorrect rejection-sampling set: the powered version of EXP-010g (status: not run). Entry in `experiments.md`. |
+| EXP-014c | Experiment, phase 4: Ablation A3: Dr. GRPO loss normalisation (status: deferred). Entry in `experiments.md`. |
+| EXP-018 | Experiment, phase 5: GRPO on a harder prompt pool (MATH levels 3-5): is the termination-only result about the prompts? (status: not run). Entry in `experiments.md`. |
+| EXP-020b | Part (b) of EXP-020, phase 5B: the unforced control runs on the laptop, which showed that the same greedy decode differs between the H100 and the laptop (the machine term). Entry in `experiments.md` under EXP-020. |
+| EXP-024 | Experiment, phase 7: Reproduction from a fresh clone: the Qwen3-1.7B-Base greedy table (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| D1 | Deliverable in `PLAN.md`: `rlvr-eval`, an evaluation harness |
+| D2 | Deliverable in `PLAN.md`: Base-model baseline report |
+| D3 | Deliverable in `PLAN.md`: Contamination and memorisation report |
+| D4 | Deliverable in `PLAN.md`: Four checkpoints on Hugging Face |
+| D5 | Deliverable in `PLAN.md`: GRPO ablation study |
+| D6 | Deliverable in `PLAN.md`: Test-time-compute chart |
+| D7 | Deliverable in `PLAN.md`: Distillation and serving table |
+| D8 | Deliverable in `PLAN.md`: From-scratch reference implementations with tests |
+| D9 | Deliverable in `PLAN.md`: Write-up |
+| W1 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: README final pass |
+| W2 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: the one chart (D6) |
+| W3 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: the two-page interview packet |
+| W4 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: paper-defence notes |
+| W5 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: drills |
+| W6 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: derivations tied to plots |
+| W7 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: review of the registry, ledger and incident log |
+| W8 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: the reproduction check (EXP-024; done 24 Oct 2026: 11,216 of 11,216 completions identical) |
+| W9 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: `PLAN.md` deliverables table |
+| W10 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: resume entry |
+| W11 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 journal, engineering notes, PR, tag `phase-7` |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| best-of-N | pick the highest-scoring of N samples by a verifier |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| DAPO | Decoupled Clip and Dynamic sAmpling Policy Optimization (source of clip-higher and dynamic sampling) |
+| DPO | Direct Preference Optimization |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PR | pull request |
+| R1 | DeepSeek-R1, the model whose reasoning traces the SFT data comes from |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |

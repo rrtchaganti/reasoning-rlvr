@@ -149,3 +149,30 @@ measurement of the noise floor: 11 % of problems flip under a change that cannot
   widening a name list changed the set.
 - *What would you do differently?* Isolate the random streams per component from the start; write
   the boilerplate-resistant probe rate first; size-match the perturbed numbers.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-002 | Experiment, phase 1: The pass@k ceiling: how much is latent in sampling? (status: done). Entry in `experiments.md`. |
+| D2 | Deliverable in `PLAN.md`: Base-model baseline report |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| AIME | American Invitational Mathematics Examination problems |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| GSM8K | Grade School Math 8K benchmark |
+| LLM | large language model |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |

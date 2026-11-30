@@ -210,3 +210,50 @@ where the table says so, where a preflight fails, where a hash does not match, o
 be broken; otherwise continue without questions. Start with `setup`, tell me what it skipped and
 what it checked, then launch `a1` and give me the step-10 projection.
 ```
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-012 | Experiment, phase 4: GRPO from `rft` against `rft`, paired: does RL beat selection, and is it sharpening or capability? (status: done: falsifier did not fire). Entry in `experiments.md`. |
+| EXP-014a | Experiment, phase 4: Ablation A1: KL beta 0.04 versus 0 (status: done: hypothesis failed in sign). Entry in `experiments.md`. |
+| EXP-014b | Experiment, phase 4: Ablation A2: dynamic sampling (and clip-higher) (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-014c | Experiment, phase 4: Ablation A3: Dr. GRPO loss normalisation (status: deferred). Entry in `experiments.md`. |
+| EXP-015 | Experiment, phase 4: The 1,536-token cap: is the missing reasoning gain an artefact of the reward's length pressure? (status: done: falsifier fired). Entry in `experiments.md`. |
+| A1 | Phase 4 ablation A1: GRPO with the KL penalty off (beta 0.04 against 0). EXP-014a. |
+| A2 | Phase 4 ablation A2: GRPO with dynamic sampling and clip-higher (the DAPO tricks). EXP-014b. |
+| A3 | Phase 4 ablation A3: the Dr. GRPO loss normalisation. EXP-014c, deferred (never run). |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| E2E | E2E Networks, the Indian cloud provider used for the GPU rentals |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| HF | Hugging Face |
+| INR | Indian rupees |
+| IST | India Standard Time (UTC + 5:30) |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| OOM | out of memory |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PR | pull request |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| SSH | secure shell (remote login) |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| UTC | Coordinated Universal Time |
+| vLLM | the inference engine used for sampling and evaluation |
+| W&B | Weights & Biases (experiment tracking) |

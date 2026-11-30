@@ -54,3 +54,39 @@ block-diagonal causal mask. The bug this project caught (`FAILURES_AND_LEARNINGS
 a boolean 4D mask passed to transformers 5.17 was *added* to the attention scores, True and False
 becoming +1 and +0 instead of 0 and -inf, so nothing was masked; the packed losses were off by up to
 0.04 nats. The test that packed equals unpacked caught it before any training run.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-000 | Experiment, phase 0: Harness self-consistency: three identical greedy evals agree (status: done). Entry in `experiments.md`. |
+| EXP-012 | Experiment, phase 4: GRPO from `rft` against `rft`, paired: does RL beat selection, and is it sharpening or capability? (status: done: falsifier did not fire). Entry in `experiments.md`. |
+| EXP-022 | Experiment, phase 5B: An outcome reward model on the laptop: best-of-N and weighted vote against majority vote (status: done: clauses 1, 3, 4 held, 2 failed; falsifier did not fire). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| EOS | end-of-sequence token |
+| fp32 | 32-bit floating point |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| HF | Hugging Face |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| KV | key-value (the attention cache) |
+| LM | language model |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PPO | Proximal Policy Optimization |
+| REINFORCE | the basic policy-gradient algorithm |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| vLLM | the inference engine used for sampling and evaluation |

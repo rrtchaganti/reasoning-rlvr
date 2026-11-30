@@ -70,3 +70,33 @@ against the treatment's by id before training.
 *Why did clip-higher do nothing?* Because with one optimiser step per batch of completions the
 importance ratio is exactly 1 when the loss is computed, so no ratio ever reaches a clip bound; the
 clip fraction was 0 throughout. Clip-higher needs several updates per batch to matter.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-018 | Experiment, phase 5: GRPO on a harder prompt pool (MATH levels 3-5): is the termination-only result about the prompts? (status: not run). Entry in `experiments.md`. |
+| EXP-020b | Part (b) of EXP-020, phase 5B: the unforced control runs on the laptop, which showed that the same greedy decode differs between the H100 and the laptop (the machine term). Entry in `experiments.md` under EXP-020. |
+| EXP-022 | Experiment, phase 5B: An outcome reward model on the laptop: best-of-N and weighted vote against majority vote (status: done: clauses 1, 3, 4 held, 2 failed; falsifier did not fire). Entry in `experiments.md`. |
+| EXP-024 | Experiment, phase 7: Reproduction from a fresh clone: the Qwen3-1.7B-Base greedy table (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| D6 | Deliverable in `PLAN.md`: Test-time-compute chart |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SHA-256 | a hash function; used here as a file checksum |
+| vLLM | the inference engine used for sampling and evaluation |
+| YAML | a configuration file format |

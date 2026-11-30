@@ -385,3 +385,84 @@ stopping. PR #9 (squash-merged), tag `phase-7`.
 - **Dr. GRPO's loss normalisation** (EXP-014c) and a **matched-incorrect RFT set** (EXP-010i):
   pre-registered and unrun.
 - **The blog post**, paused by the user.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-000 | Experiment, phase 0: Harness self-consistency: three identical greedy evals agree (status: done). Entry in `experiments.md`. |
+| EXP-009 | Experiment, phase 3: Solve-rate distribution of the SFT policy on its training prompts (status: done: sampled at a 2,048 cap, see deviation). Entry in `experiments.md`. |
+| EXP-010g | Experiment, phase 4, Phase 3 ablation: RFT without the correctness filter: selection or self-distillation? (status: done: inconclusive by construction). Entry in `experiments.md`. |
+| EXP-010i | Experiment, phase 3 debt: Matched-incorrect rejection-sampling set: the powered version of EXP-010g (status: not run). Entry in `experiments.md`. |
+| EXP-014c | Experiment, phase 4: Ablation A3: Dr. GRPO loss normalisation (status: deferred). Entry in `experiments.md`. |
+| EXP-015 | Experiment, phase 4: The 1,536-token cap: is the missing reasoning gain an artefact of the reward's length pressure? (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-016 | Experiment, phase 5: Budget forcing on the SFT and RFT checkpoints: does a decoding rule recover the termination gain? (status: done: hypothesis held on three of four clauses, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-017 | Experiment, phase 5: Accuracy against generated tokens: majority vote and pass@k from the existing sample sets (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-018 | Experiment, phase 5: GRPO on a harder prompt pool (MATH levels 3-5): is the termination-only result about the prompts? (status: not run). Entry in `experiments.md`. |
+| Q1 | Pre-registered research question in `PLAN.md` section 6: At equal GPU-hours, how much accuracy does SFT, RFT, GRPO each add? |
+| Q2 | Pre-registered research question in `PLAN.md` section 6: Is the KL term needed at this scale? |
+| Q3 | Pre-registered research question in `PLAN.md` section 6: Do clip-higher and dynamic sampling help? |
+| Q4 | Pre-registered research question in `PLAN.md` section 6: Does length normalisation cause length growth? |
+| Q5 | Pre-registered research question in `PLAN.md` section 6: Does RL add capability or sharpen? |
+| Q6 | Pre-registered research question in `PLAN.md` section 6: Where does the RL policy sit vs voting over SFT? |
+| Q7 | Pre-registered research question in `PLAN.md` section 6: Does training on GSM8K/MATH transfer to Countdown? |
+| Q8 | Pre-registered research question in `PLAN.md` section 6: What survives distillation and 4-bit quantisation? |
+| Q9 | Pre-registered research question in `PLAN.md` section 6: Are the gains reasoning or recall? |
+| Q10 | Pre-registered research question in `PLAN.md` section 6: Which MATH levels does each stage move? |
+| D1 | Deliverable in `PLAN.md`: `rlvr-eval`, an evaluation harness |
+| D2 | Deliverable in `PLAN.md`: Base-model baseline report |
+| D3 | Deliverable in `PLAN.md`: Contamination and memorisation report |
+| D4 | Deliverable in `PLAN.md`: Four checkpoints on Hugging Face |
+| D5 | Deliverable in `PLAN.md`: GRPO ablation study |
+| D6 | Deliverable in `PLAN.md`: Test-time-compute chart |
+| D7 | Deliverable in `PLAN.md`: Distillation and serving table |
+| D8 | Deliverable in `PLAN.md`: From-scratch reference implementations with tests |
+| D9 | Deliverable in `PLAN.md`: Write-up |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| AIME24 | the 2024 AIME problems (30) |
+| AUROC | area under the ROC curve |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CoT | chain of thought |
+| CUDA | NVIDIA's GPU programming platform |
+| DAPO | Decoupled Clip and Dynamic sAmpling Policy Optimization (source of clip-higher and dynamic sampling) |
+| DPO | Direct Preference Optimization |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| E2E | E2E Networks, the Indian cloud provider used for the GPU rentals |
+| fp32 | 32-bit floating point |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| KV | key-value (the attention cache) |
+| L4 | NVIDIA L4 data-centre GPU (24 GB) |
+| LoRA | low-rank adaptation (trains small added matrices instead of all weights) |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PPO | Proximal Policy Optimization |
+| PR | pull request |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RL | reinforcement learning |
+| RTX | NVIDIA's consumer GPU line (the laptop's RTX 4060, 8 GB) |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| USD | US dollars |
+| vLLM | the inference engine used for sampling and evaluation |
+| WSL | Windows Subsystem for Linux |
+| WSL2 | Windows Subsystem for Linux, version 2 |

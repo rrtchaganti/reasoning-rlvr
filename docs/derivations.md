@@ -69,3 +69,44 @@ behaviour distils, is recorded there as an open question.
 training 12 minutes, the stop rule nothing. Ten times the compute would go to GRPO on harder prompts
 (EXP-018) with two seeds, the Dr. GRPO loss (EXP-014c) and a matched-incorrect RFT set (EXP-010i); not
 to more steps of the same configuration, whose reward plateaued by step 50.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-010i | Experiment, phase 3 debt: Matched-incorrect rejection-sampling set: the powered version of EXP-010g (status: not run). Entry in `experiments.md`. |
+| EXP-014a | Experiment, phase 4: Ablation A1: KL beta 0.04 versus 0 (status: done: hypothesis failed in sign). Entry in `experiments.md`. |
+| EXP-014b | Experiment, phase 4: Ablation A2: dynamic sampling (and clip-higher) (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-014c | Experiment, phase 4: Ablation A3: Dr. GRPO loss normalisation (status: deferred). Entry in `experiments.md`. |
+| EXP-018 | Experiment, phase 5: GRPO on a harder prompt pool (MATH levels 3-5): is the termination-only result about the prompts? (status: not run). Entry in `experiments.md`. |
+| EXP-021 | Experiment, phase 5B: "Wait" before the stop: does sequential extension help a looping model? (status: done: hypothesis held except the "below the stop at B + 512" clause; falsifier did not fire). Entry in `experiments.md`. |
+| EXP-022 | Experiment, phase 5B: An outcome reward model on the laptop: best-of-N and weighted vote against majority vote (status: done: clauses 1, 3, 4 held, 2 failed; falsifier did not fire). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| best-of-N | pick the highest-scoring of N samples by a verifier |
+| DAPO | Decoupled Clip and Dynamic sAmpling Policy Optimization (source of clip-higher and dynamic sampling) |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| L4 | NVIDIA L4 data-centre GPU (24 GB) |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@1 | accuracy of one (greedy) answer per problem |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PPO | Proximal Policy Optimization |
+| REINFORCE | the basic policy-gradient algorithm |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RL | reinforcement learning |
+| USD | US dollars |

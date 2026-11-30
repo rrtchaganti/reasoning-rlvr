@@ -138,3 +138,25 @@ patches, shim) in the dataset Raviteja546/reasoning-rlvr-samples.
 | SFT 23k x 2 epochs (flash + packing) | about 1.8 h (sdpa unpacked: 3.0 h) |
 | RFT 11k kept examples, 1 epoch | 12 min |
 | vLLM start to first token | about 1 min per rlvr-eval call |
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| CUDA | NVIDIA's GPU programming platform |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| UTC | Coordinated Universal Time |
+| vLLM | the inference engine used for sampling and evaluation |
+| YAML | a configuration file format |

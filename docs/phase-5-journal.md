@@ -136,3 +136,48 @@ turned "no gain" into +2.0 [0.6, 3.6] on MATH-500 at 2,048, and put GRPO level w
 when both are stopped at the same budget. The trace analysis needed one measure added after its first run (the
 answer by the end of the first cycle), because under zero-shot the whole solution is the repeating
 unit; both measures are reported.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-010i | Experiment, phase 3 debt: Matched-incorrect rejection-sampling set: the powered version of EXP-010g (status: not run). Entry in `experiments.md`. |
+| EXP-016 | Experiment, phase 5: Budget forcing on the SFT and RFT checkpoints: does a decoding rule recover the termination gain? (status: done: hypothesis held on three of four clauses, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-017 | Experiment, phase 5: Accuracy against generated tokens: majority vote and pass@k from the existing sample sets (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-019 | Experiment, phase 5: DPO on finished-correct versus looping pairs: the cheapest teacher of termination (status: dropped). Entry in `experiments.md`. |
+| EXP-020 | Experiment, phase 5B: The two Phase 5 debts: the GRPO checkpoint under the stop rule, and the laptop control run (status: done: (a) held in size on one machine, mechanism clause failed; (b) falsifier fired). Entry in `experiments.md`. |
+| EXP-021 | Experiment, phase 5B: "Wait" before the stop: does sequential extension help a looping model? (status: done: hypothesis held except the "below the stop at B + 512" clause; falsifier did not fire). Entry in `experiments.md`. |
+| EXP-022 | Experiment, phase 5B: An outcome reward model on the laptop: best-of-N and weighted vote against majority vote (status: done: clauses 1, 3, 4 held, 2 failed; falsifier did not fire). Entry in `experiments.md`. |
+| EXP-023 | Experiment, phase 6: The traces: what a loop is, where it starts, and what GRPO removed (status: done: clauses 2 and 5 held, 1 and 4 half, 3 failed on GSM8K as stated; neither falsifier's reading follows). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| AUROC | area under the ROC curve |
+| best-of-N | pick the highest-scoring of N samples by a verifier |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CLI | command-line interface |
+| CoT | chain of thought |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PEFT | parameter-efficient fine-tuning; Hugging Face's library for LoRA |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| UTC | Coordinated Universal Time |
+| vLLM | the inference engine used for sampling and evaluation |
+| WSL | Windows Subsystem for Linux |

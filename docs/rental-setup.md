@@ -444,3 +444,51 @@ lock file stays untouched. Claude Code is a native binary in `/root/.local/bin`,
 
    `uv tool install` exposes only the package's own executables (`jupyter-lab`), not the generic `jupyter`
    launcher from jupyter-core, so the commands above use `jupyter-lab` (17 Oct 2026).
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-002 | Experiment, phase 1: The pass@k ceiling: how much is latent in sampling? (status: done). Entry in `experiments.md`. |
+| EXP-010b | Experiment, phase 3: Compute-matched control: one more SFT epoch on fresh traces (status: done, with a deviation: the traces were not fresh). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| A30 | NVIDIA A30 data-centre GPU |
+| A40 | NVIDIA A40 data-centre GPU |
+| AIME24 | the 2024 AIME problems (30) |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CUDA | NVIDIA's GPU programming platform |
+| DPO | Direct Preference Optimization |
+| E2E | E2E Networks, the Indian cloud provider used for the GPU rentals |
+| fp32 | 32-bit floating point |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| HF | Hugging Face |
+| INR | Indian rupees |
+| JSONL | JSON Lines: one JSON object per line |
+| KV | key-value (the attention cache) |
+| L4 | NVIDIA L4 data-centre GPU (24 GB) |
+| L40S | NVIDIA L40S data-centre GPU (48 GB) |
+| LoRA | low-rank adaptation (trains small added matrices instead of all weights) |
+| LR | learning rate |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| SSH | secure shell (remote login) |
+| SXM | NVIDIA's server-board GPU module form factor |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| USD | US dollars |
+| vLLM | the inference engine used for sampling and evaluation |

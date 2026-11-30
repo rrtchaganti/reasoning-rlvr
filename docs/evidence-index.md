@@ -59,3 +59,31 @@ python scripts/evidence.py --claims configs/evidence/claims.yaml \
 
 Adding a claim: one YAML entry with its rule, runs, eval and the number as quoted; the index then
 checks it. A claim whose files are missing is listed as such, not skipped silently.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-016 | Experiment, phase 5: Budget forcing on the SFT and RFT checkpoints: does a decoding rule recover the termination gain? (status: done: hypothesis held on three of four clauses, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-017 | Experiment, phase 5: Accuracy against generated tokens: majority vote and pass@k from the existing sample sets (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| P1 | Evidence root: the Phase 1 greedy runs of the base models on the laptop. |
+| P4 | Evidence root: the Phase 4 H100 session-2 archive (every GRPO run's evals and logs). |
+| P23 | Evidence root: the Phase 2 and 3 H100 session archive (SFT, RFT, controls, seeds). |
+| A2 | Here the name of an evidence root: the Phase 4 session-2 second addendum archive (the KL-off checkpoint's zero-shot eval and the offline KL), not ablation A2. |
+| HUB | Evidence root: the sample sets with every sample's text, on the Hugging Face Hub (`Raviteja546/reasoning-rlvr-samples`). |
+| LAP | Evidence root: the Phase 5 and 5B runs on the laptop (forced stop, Wait, controls). |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| SHA-256 | a hash function; used here as a file checksum |
+| YAML | a configuration file format |
