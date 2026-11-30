@@ -234,3 +234,59 @@ Never dropped: the main run's full evals, the pinned subsets, the CIs.
    (within noise at 1.5x the step time); EXP-015's falsifier fired (the cap is not what limits the
    reasoning gain). 13.45 node-hours, INR 5,100, nothing dropped; the notebook Deleted the same day.
    The next plan is `docs/phase-5-plan.md`, built from `docs/research-narrative.md` "Open now".
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-009 | Experiment, phase 3: Solve-rate distribution of the SFT policy on its training prompts (status: done: sampled at a 2,048 cap, see deviation). Entry in `experiments.md`. |
+| EXP-010 | Experiment, phase 3: Rejection-sampling fine-tuning versus SFT, paired (status: done: n = 64 on 300-problem subsets, see deviation). Entry in `experiments.md`. |
+| EXP-010g | Experiment, phase 4, Phase 3 ablation: RFT without the correctness filter: selection or self-distillation? (status: done: inconclusive by construction). Entry in `experiments.md`. |
+| EXP-010h | Experiment, phase 4, Phase 3 ablation: Random-two instead of shortest-two: how much of RFT's stopping effect is length selection? (status: done). Entry in `experiments.md`. |
+| EXP-012 | Experiment, phase 4: GRPO from `rft` against `rft`, paired: does RL beat selection, and is it sharpening or capability? (status: done: falsifier did not fire). Entry in `experiments.md`. |
+| EXP-013 | Experiment, phase 4: Seed repeat of the main GRPO run: the noise row (status: done: MATH-500 hypothesis failed). Entry in `experiments.md`. |
+| EXP-014a | Experiment, phase 4: Ablation A1: KL beta 0.04 versus 0 (status: done: hypothesis failed in sign). Entry in `experiments.md`. |
+| EXP-014b | Experiment, phase 4: Ablation A2: dynamic sampling (and clip-higher) (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-014c | Experiment, phase 4: Ablation A3: Dr. GRPO loss normalisation (status: deferred). Entry in `experiments.md`. |
+| EXP-015 | Experiment, phase 4: The 1,536-token cap: is the missing reasoning gain an artefact of the reward's length pressure? (status: done: falsifier fired). Entry in `experiments.md`. |
+| A1 | Phase 4 ablation A1: GRPO with the KL penalty off (beta 0.04 against 0). EXP-014a. |
+| A2 | Phase 4 ablation A2: GRPO with dynamic sampling and clip-higher (the DAPO tricks). EXP-014b. |
+| A3 | Phase 4 ablation A3: the Dr. GRPO loss normalisation. EXP-014c, deferred (never run). |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| AIME24 | the 2024 AIME problems (30) |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| IST | India Standard Time (UTC + 5:30) |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| KV | key-value (the attention cache) |
+| LR | learning rate |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| OOM | out of memory |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PPO | Proximal Policy Optimization |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RL | reinforcement learning |
+| RLVR | reinforcement learning with verifiable rewards (a program checks the answer) |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| USD | US dollars |
+| vLLM | the inference engine used for sampling and evaluation |
+| W&B | Weights & Biases (experiment tracking) |
+| YAML | a configuration file format |

@@ -27,3 +27,20 @@ without its link there), and [`rental-setup.md`](rental-setup.md), the rented-GP
 pages [`phase-3-plan.md`](phase-3-plan.md), [`phase-4-plan.md`](phase-4-plan.md) and
 [`phase-5-plan.md`](phase-5-plan.md) (Phase 5 option A, done) and [`plan-after-phase-4.md`](plan-after-phase-4.md)
 (Phases 5B to 7, one numbering, no further rental; proposed 22 Oct 2026).
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PR | pull request |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |

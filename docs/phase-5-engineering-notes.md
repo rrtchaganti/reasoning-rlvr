@@ -157,3 +157,48 @@ beyond the file; 6.4 hours were lost to a DNS lookup inside one. *Your verifier 
 why does best-of-32 lose to a vote?* Because the arg-max of 32 draws selects the verifier's errors:
 the more candidates, the likelier one wrong derivation scores above every right one. The vote uses
 the verifier's score as a weight across many draws and does not have that failure.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-000 | Experiment, phase 0: Harness self-consistency: three identical greedy evals agree (status: done). Entry in `experiments.md`. |
+| EXP-010i | Experiment, phase 3 debt: Matched-incorrect rejection-sampling set: the powered version of EXP-010g (status: not run). Entry in `experiments.md`. |
+| EXP-016 | Experiment, phase 5: Budget forcing on the SFT and RFT checkpoints: does a decoding rule recover the termination gain? (status: done: hypothesis held on three of four clauses, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-017 | Experiment, phase 5: Accuracy against generated tokens: majority vote and pass@k from the existing sample sets (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-018 | Experiment, phase 5: GRPO on a harder prompt pool (MATH levels 3-5): is the termination-only result about the prompts? (status: not run). Entry in `experiments.md`. |
+| EXP-019 | Experiment, phase 5: DPO on finished-correct versus looping pairs: the cheapest teacher of termination (status: dropped). Entry in `experiments.md`. |
+| EXP-020b | Part (b) of EXP-020, phase 5B: the unforced control runs on the laptop, which showed that the same greedy decode differs between the H100 and the laptop (the machine term). Entry in `experiments.md` under EXP-020. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| AUROC | area under the ROC curve |
+| best-of-N | pick the highest-scoring of N samples by a verifier |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CLI | command-line interface |
+| fp32 | 32-bit floating point |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| LoRA | low-rank adaptation (trains small added matrices instead of all weights) |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PEFT | parameter-efficient fine-tuning; Hugging Face's library for LoRA |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RTX | NVIDIA's consumer GPU line (the laptop's RTX 4060, 8 GB) |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| vLLM | the inference engine used for sampling and evaluation |
+| WSL | Windows Subsystem for Linux |
+| WSL2 | Windows Subsystem for Linux, version 2 |

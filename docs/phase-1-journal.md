@@ -129,3 +129,38 @@ PR body), a self-review of the 43-file diff was done (no CRLF, no leftovers, no 
 `docs/rental-setup.md` was written (driver 580+ / CUDA 13 or re-pin torch; hash check of the perturbed set
 on the box). PR #2 merged with a merge commit (fd70ca0), tag `phase-1`. 116 tests. Local compute 2.34
 GPU-hours total, USD 0.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-001 | Experiment, phase 1: Base-model greedy baselines against the Qwen3 technical report (status: done). Entry in `experiments.md`. |
+| EXP-002 | Experiment, phase 1: The pass@k ceiling: how much is latent in sampling? (status: done). Entry in `experiments.md`. |
+| EXP-003 | Experiment, phase 1: Contamination and memorisation baselines of the base model (status: done). Entry in `experiments.md`. |
+| EXP-003b | Experiment, phase 1: Names-only perturbation: is the GSM8K gap recall or arithmetic? (status: done). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| CoT | chain of thought |
+| CRLF | Windows line ending (carriage return + line feed) |
+| CUDA | NVIDIA's GPU programming platform |
+| GSM8K | Grade School Math 8K benchmark |
+| LLM | large language model |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PR | pull request |
+| RL | reinforcement learning |
+| USD | US dollars |
+| vLLM | the inference engine used for sampling and evaluation |
+| WSL | Windows Subsystem for Linux |

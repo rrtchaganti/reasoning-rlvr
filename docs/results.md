@@ -168,3 +168,72 @@ clip fraction 0, zero-variance groups 30 % flat, 56 s/step on one H100. KL off: 
 per token against the main run's 0.006, finished rate 0.96, mean completion 611 tokens; dynamic
 sampling: 43.5 informative groups of 64 per step, one zero-advantage fill in 200 steps, 85 s/step; the
 2,048 cap: finished rate 0.82, p90 at the cap throughout, 72 s/step.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-000 | Experiment, phase 0: Harness self-consistency: three identical greedy evals agree (status: done). Entry in `experiments.md`. |
+| EXP-001 | Experiment, phase 1: Base-model greedy baselines against the Qwen3 technical report (status: done). Entry in `experiments.md`. |
+| EXP-003 | Experiment, phase 1: Contamination and memorisation baselines of the base model (status: done). Entry in `experiments.md`. |
+| EXP-006 | Experiment, phase 2: SFT on distilled traces: what the format and a competent style buy (status: done). Entry in `experiments.md`. |
+| EXP-008 | Experiment, phase 2: SFT data-scaling curve: 25 % / 50 % / 100 % of the filtered set (status: done). Entry in `experiments.md`. |
+| EXP-010 | Experiment, phase 3: Rejection-sampling fine-tuning versus SFT, paired (status: done: n = 64 on 300-problem subsets, see deviation). Entry in `experiments.md`. |
+| EXP-010b | Experiment, phase 3: Compute-matched control: one more SFT epoch on fresh traces (status: done, with a deviation: the traces were not fresh). Entry in `experiments.md`. |
+| EXP-010c | Experiment, phase 3: The think-tag deficit at an 8,192-token cap (status: done: decision rule written before the run). Entry in `experiments.md`. |
+| EXP-010f | Experiment, phase 3: pass@k in the trained format: think-tag, n = 32, T = 0.6 (status: done: rule written before the run). Entry in `experiments.md`. |
+| EXP-010g | Experiment, phase 4, Phase 3 ablation: RFT without the correctness filter: selection or self-distillation? (status: done: inconclusive by construction). Entry in `experiments.md`. |
+| EXP-010h | Experiment, phase 4, Phase 3 ablation: Random-two instead of shortest-two: how much of RFT's stopping effect is length selection? (status: done). Entry in `experiments.md`. |
+| EXP-012 | Experiment, phase 4: GRPO from `rft` against `rft`, paired: does RL beat selection, and is it sharpening or capability? (status: done: falsifier did not fire). Entry in `experiments.md`. |
+| EXP-013 | Experiment, phase 4: Seed repeat of the main GRPO run: the noise row (status: done: MATH-500 hypothesis failed). Entry in `experiments.md`. |
+| EXP-014a | Experiment, phase 4: Ablation A1: KL beta 0.04 versus 0 (status: done: hypothesis failed in sign). Entry in `experiments.md`. |
+| EXP-014b | Experiment, phase 4: Ablation A2: dynamic sampling (and clip-higher) (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-014c | Experiment, phase 4: Ablation A3: Dr. GRPO loss normalisation (status: deferred). Entry in `experiments.md`. |
+| EXP-015 | Experiment, phase 4: The 1,536-token cap: is the missing reasoning gain an artefact of the reward's length pressure? (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-016 | Experiment, phase 5: Budget forcing on the SFT and RFT checkpoints: does a decoding rule recover the termination gain? (status: done: hypothesis held on three of four clauses, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-017 | Experiment, phase 5: Accuracy against generated tokens: majority vote and pass@k from the existing sample sets (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-020 | Experiment, phase 5B: The two Phase 5 debts: the GRPO checkpoint under the stop rule, and the laptop control run (status: done: (a) held in size on one machine, mechanism clause failed; (b) falsifier fired). Entry in `experiments.md`. |
+| EXP-021 | Experiment, phase 5B: "Wait" before the stop: does sequential extension help a looping model? (status: done: hypothesis held except the "below the stop at B + 512" clause; falsifier did not fire). Entry in `experiments.md`. |
+| EXP-022 | Experiment, phase 5B: An outcome reward model on the laptop: best-of-N and weighted vote against majority vote (status: done: clauses 1, 3, 4 held, 2 failed; falsifier did not fire). Entry in `experiments.md`. |
+| EXP-024 | Experiment, phase 7: Reproduction from a fresh clone: the Qwen3-1.7B-Base greedy table (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| Q1 | Pre-registered research question in `PLAN.md` section 6: At equal GPU-hours, how much accuracy does SFT, RFT, GRPO each add? |
+| Q2 | Pre-registered research question in `PLAN.md` section 6: Is the KL term needed at this scale? |
+| Q3 | Pre-registered research question in `PLAN.md` section 6: Do clip-higher and dynamic sampling help? |
+| Q4 | Pre-registered research question in `PLAN.md` section 6: Does length normalisation cause length growth? |
+| Q5 | Pre-registered research question in `PLAN.md` section 6: Does RL add capability or sharpen? |
+| Q6 | Pre-registered research question in `PLAN.md` section 6: Where does the RL policy sit vs voting over SFT? |
+| Q7 | Pre-registered research question in `PLAN.md` section 6: Does training on GSM8K/MATH transfer to Countdown? |
+| Q8 | Pre-registered research question in `PLAN.md` section 6: What survives distillation and 4-bit quantisation? |
+| Q9 | Pre-registered research question in `PLAN.md` section 6: Are the gains reasoning or recall? |
+| Q10 | Pre-registered research question in `PLAN.md` section 6: Which MATH levels does each stage move? |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| AUROC | area under the ROC curve |
+| best-of-N | pick the highest-scoring of N samples by a verifier |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CoT | chain of thought |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| LoRA | low-rank adaptation (trains small added matrices instead of all weights) |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@1 | accuracy of one (greedy) answer per problem |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RL | reinforcement learning |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| vLLM | the inference engine used for sampling and evaluation |

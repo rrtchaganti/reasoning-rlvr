@@ -163,3 +163,55 @@ zero are on perturbed GSM8K, single-seed); whether harder prompts would change t
    2,048 cap; log the think length; append the train log per step.
 10. *What is the cheapest way to get what GRPO got here?* Unknown yet: EXP-016 (a decoding rule, free)
     and EXP-019 (DPO on pairs, 20 minutes) are the pre-registered tests.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-010g | Experiment, phase 4, Phase 3 ablation: RFT without the correctness filter: selection or self-distillation? (status: done: inconclusive by construction). Entry in `experiments.md`. |
+| EXP-010i | Experiment, phase 3 debt: Matched-incorrect rejection-sampling set: the powered version of EXP-010g (status: not run). Entry in `experiments.md`. |
+| EXP-013 | Experiment, phase 4: Seed repeat of the main GRPO run: the noise row (status: done: MATH-500 hypothesis failed). Entry in `experiments.md`. |
+| EXP-014c | Experiment, phase 4: Ablation A3: Dr. GRPO loss normalisation (status: deferred). Entry in `experiments.md`. |
+| EXP-015 | Experiment, phase 4: The 1,536-token cap: is the missing reasoning gain an artefact of the reward's length pressure? (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-016 | Experiment, phase 5: Budget forcing on the SFT and RFT checkpoints: does a decoding rule recover the termination gain? (status: done: hypothesis held on three of four clauses, falsifier did not fire). Entry in `experiments.md`. |
+| EXP-018 | Experiment, phase 5: GRPO on a harder prompt pool (MATH levels 3-5): is the termination-only result about the prompts? (status: not run). Entry in `experiments.md`. |
+| EXP-019 | Experiment, phase 5: DPO on finished-correct versus looping pairs: the cheapest teacher of termination (status: dropped). Entry in `experiments.md`. |
+| A1 | Phase 4 ablation A1: GRPO with the KL penalty off (beta 0.04 against 0). EXP-014a. |
+| A3 | Phase 4 ablation A3: the Dr. GRPO loss normalisation. EXP-014c, deferred (never run). |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| AIME24 | the 2024 AIME problems (30) |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CoT | chain of thought |
+| DAPO | Decoupled Clip and Dynamic sAmpling Policy Optimization (source of clip-higher and dynamic sampling) |
+| DPO | Direct Preference Optimization |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| EOS | end-of-sequence token |
+| fp32 | 32-bit floating point |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| LR | learning rate |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PPO | Proximal Policy Optimization |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| UTC | Coordinated Universal Time |
+| vLLM | the inference engine used for sampling and evaluation |

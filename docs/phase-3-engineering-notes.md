@@ -204,3 +204,42 @@ sampling of 7,388 prompts at a 2,048 cap 1 h 19 min; n = 64 on 300-problem subse
   change the conclusion" before any ran, and I chose which to run and read each verdict against
   its rule. The analysis cost 52 minutes of idle GPU and the runs four hours; the answers to the
   first two interview questions above come from them.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-009 | Experiment, phase 3: Solve-rate distribution of the SFT policy on its training prompts (status: done: sampled at a 2,048 cap, see deviation). Entry in `experiments.md`. |
+| EXP-010 | Experiment, phase 3: Rejection-sampling fine-tuning versus SFT, paired (status: done: n = 64 on 300-problem subsets, see deviation). Entry in `experiments.md`. |
+| EXP-010b | Experiment, phase 3: Compute-matched control: one more SFT epoch on fresh traces (status: done, with a deviation: the traces were not fresh). Entry in `experiments.md`. |
+| EXP-010c | Experiment, phase 3: The think-tag deficit at an 8,192-token cap (status: done: decision rule written before the run). Entry in `experiments.md`. |
+| EXP-010f | Experiment, phase 3: pass@k in the trained format: think-tag, n = 32, T = 0.6 (status: done: rule written before the run). Entry in `experiments.md`. |
+| EXP-011 | Experiment, phase 3: A second RFT iteration from `rft` (status: dropped). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| LR | learning rate |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@1 | accuracy of one (greedy) answer per problem |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RL | reinforcement learning |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| UTC | Coordinated Universal Time |
+| YAML | a configuration file format |

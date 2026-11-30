@@ -191,3 +191,44 @@ harness fixes with tests (3e055ad), the rental docs (77da2be), the Phase 2 close
 its merge, then this branch's close-out: the report (`outputs/reports/phase-3.md`), the registry
 entries including the five post-hoc experiments with their pre-written rules, the ledger, the
 engineering notes, the model card and the RFT manifest, and the Phase 4 plan's first page.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-002 | Experiment, phase 1: The pass@k ceiling: how much is latent in sampling? (status: done). Entry in `experiments.md`. |
+| EXP-009 | Experiment, phase 3: Solve-rate distribution of the SFT policy on its training prompts (status: done: sampled at a 2,048 cap, see deviation). Entry in `experiments.md`. |
+| EXP-010 | Experiment, phase 3: Rejection-sampling fine-tuning versus SFT, paired (status: done: n = 64 on 300-problem subsets, see deviation). Entry in `experiments.md`. |
+| EXP-010b | Experiment, phase 3: Compute-matched control: one more SFT epoch on fresh traces (status: done, with a deviation: the traces were not fresh). Entry in `experiments.md`. |
+| EXP-011 | Experiment, phase 3: A second RFT iteration from `rft` (status: dropped). Entry in `experiments.md`. |
+| Q1 | Pre-registered research question in `PLAN.md` section 6: At equal GPU-hours, how much accuracy does SFT, RFT, GRPO each add? |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| E2E | E2E Networks, the Indian cloud provider used for the GPU rentals |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| IST | India Standard Time (UTC + 5:30) |
+| L4 | NVIDIA L4 data-centre GPU (24 GB) |
+| LoRA | low-rank adaptation (trains small added matrices instead of all weights) |
+| LR | learning rate |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@1 | accuracy of one (greedy) answer per problem |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| UTC | Coordinated Universal Time |

@@ -394,3 +394,53 @@ Environment (driver, memory limits, uv, headers): about half of Phase 0. Writing
 references with tests: a third. Debugging the three smoke-run bugs and EXP-000: the rest. The
 reference implementations were the fastest part because each had a closed form to test against;
 the environment was the slowest because each failure surfaced only after a multi-minute start-up.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-000 | Experiment, phase 0: Harness self-consistency: three identical greedy evals agree (status: done). Entry in `experiments.md`. |
+| Q5 | Pre-registered research question in `PLAN.md` section 6: Does RL add capability or sharpen? |
+| A1 | Phase 4 ablation A1: GRPO with the KL penalty off (beta 0.04 against 0). EXP-014a. |
+| A2 | Phase 4 ablation A2: GRPO with dynamic sampling and clip-higher (the DAPO tricks). EXP-014b. |
+| A3 | Phase 4 ablation A3: the Dr. GRPO loss normalisation. EXP-014c, deferred (never run). |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CLI | command-line interface |
+| CUDA | NVIDIA's GPU programming platform |
+| DAPO | Decoupled Clip and Dynamic sAmpling Policy Optimization (source of clip-higher and dynamic sampling) |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| EOS | end-of-sequence token |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| HF | Hugging Face |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| KV | key-value (the attention cache) |
+| LLM | large language model |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@1 | accuracy of one (greedy) answer per problem |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PR | pull request |
+| R1 | DeepSeek-R1, the model whose reasoning traces the SFT data comes from |
+| REINFORCE | the basic policy-gradient algorithm |
+| RL | reinforcement learning |
+| SHA-256 | a hash function; used here as a file checksum |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| vLLM | the inference engine used for sampling and evaluation |
+| WSL | Windows Subsystem for Linux |
+| WSL2 | Windows Subsystem for Linux, version 2 |
+| YAML | a configuration file format |

@@ -808,3 +808,75 @@ registry entries, the ledger rows, this journal, the engineering notes and the P
 Phase 3 runs that explain the think-tag deficit (an 8,192-token cap changes nothing, truncation is
 looping; T = 0.6 removes most of it) are cited in the Phase 2 report because they are about this
 checkpoint; their record is the Phase 3 journal.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-002 | Experiment, phase 1: The pass@k ceiling: how much is latent in sampling? (status: done). Entry in `experiments.md`. |
+| EXP-003 | Experiment, phase 1: Contamination and memorisation baselines of the base model (status: done). Entry in `experiments.md`. |
+| EXP-004 | Experiment, phase 2: Training-data overlap between OpenR1-Math-220k and every eval set (status: done). Entry in `experiments.md`. |
+| EXP-005 | Experiment, phase 2: SFT learning-rate sweep on a 10 % subset (status: done). Entry in `experiments.md`. |
+| EXP-006 | Experiment, phase 2: SFT on distilled traces: what the format and a competent style buy (status: done). Entry in `experiments.md`. |
+| EXP-007 | Experiment, phase 2: LoRA r = 64 versus full fine-tune at the same data and epochs (status: not run). Entry in `experiments.md`. |
+| EXP-008 | Experiment, phase 2: SFT data-scaling curve: 25 % / 50 % / 100 % of the filtered set (status: done). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| A30 | NVIDIA A30 data-centre GPU |
+| A40 | NVIDIA A40 data-centre GPU |
+| AIME | American Invitational Mathematics Examination problems |
+| AIME24 | the 2024 AIME problems (30) |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CoT | chain of thought |
+| CUDA | NVIDIA's GPU programming platform |
+| DPO | Direct Preference Optimization |
+| E2E | E2E Networks, the Indian cloud provider used for the GPU rentals |
+| EOS | end-of-sequence token |
+| fp32 | 32-bit floating point |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| HF | Hugging Face |
+| INR | Indian rupees |
+| IST | India Standard Time (UTC + 5:30) |
+| JSONL | JSON Lines: one JSON object per line |
+| KV | key-value (the attention cache) |
+| L4 | NVIDIA L4 data-centre GPU (24 GB) |
+| L40S | NVIDIA L40S data-centre GPU (48 GB) |
+| LM | language model |
+| LoRA | low-rank adaptation (trains small added matrices instead of all weights) |
+| LR | learning rate |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@1 | accuracy of one (greedy) answer per problem |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PEFT | parameter-efficient fine-tuning; Hugging Face's library for LoRA |
+| PR | pull request |
+| R1 | DeepSeek-R1, the model whose reasoning traces the SFT data comes from |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RL | reinforcement learning |
+| SDPA | scaled dot-product attention |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| SSH | secure shell (remote login) |
+| SXM | NVIDIA's server-board GPU module form factor |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| USD | US dollars |
+| UTC | Coordinated Universal Time |
+| vLLM | the inference engine used for sampling and evaluation |
+| W&B | Weights & Biases (experiment tracking) |
+| WSL | Windows Subsystem for Linux |
+| YAML | a configuration file format |

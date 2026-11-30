@@ -146,3 +146,46 @@ text, checked CI, pressed "Ready for review", merged with a merge commit (PR #1,
 - The harness refuses a dirty tree; nothing tracked is edited while a run is in progress.
 - Long GPU jobs run from your terminal; the assistant prepares the exact command and the log path.
 - Files are written with explicit LF; patches with backslashes go through the editor tool, not a heredoc.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-000 | Experiment, phase 0: Harness self-consistency: three identical greedy evals agree (status: done). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| AIME24 | the 2024 AIME problems (30) |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| CLI | command-line interface |
+| CRLF | Windows line ending (carriage return + line feed) |
+| CUDA | NVIDIA's GPU programming platform |
+| Dr. GRPO | "GRPO done right": a variant that changes how the loss is normalised over tokens |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| HF | Hugging Face |
+| KL | Kullback-Leibler divergence; here the penalty that keeps the policy close to the reference model |
+| KV | key-value (the attention cache) |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| MSYS | the Unix layer under Git Bash on Windows |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PR | pull request |
+| RTX | NVIDIA's consumer GPU line (the laptop's RTX 4060, 8 GB) |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| USD | US dollars |
+| vLLM | the inference engine used for sampling and evaluation |
+| WSL | Windows Subsystem for Linux |
+| WSL2 | Windows Subsystem for Linux, version 2 |

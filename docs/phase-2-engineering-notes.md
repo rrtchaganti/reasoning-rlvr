@@ -348,3 +348,56 @@ Rows in `COMPUTE.md`.
   because its completions are 2-4x the base's; the projection script assumed the greedy mean length.
   1.7 h was idle or debugging: a tmux name-prefix match, a stale secret in a shell copy, a YAML
   string. Each has a fix in the repo or the next-session guide.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-002 | Experiment, phase 1: The pass@k ceiling: how much is latent in sampling? (status: done). Entry in `experiments.md`. |
+| EXP-005 | Experiment, phase 2: SFT learning-rate sweep on a 10 % subset (status: done). Entry in `experiments.md`. |
+| EXP-006 | Experiment, phase 2: SFT on distilled traces: what the format and a competent style buy (status: done). Entry in `experiments.md`. |
+| EXP-007 | Experiment, phase 2: LoRA r = 64 versus full fine-tune at the same data and epochs (status: not run). Entry in `experiments.md`. |
+| EXP-008 | Experiment, phase 2: SFT data-scaling curve: 25 % / 50 % / 100 % of the filtered set (status: done). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| A100 | NVIDIA A100 data-centre GPU |
+| AIME24 | the 2024 AIME problems (30) |
+| bf16 | bfloat16, the 16-bit number format used in training and decoding |
+| CI | confidence interval (95 % paired bootstrap unless stated); in `ci_local.sh` and "CI checks", continuous integration |
+| E2E | E2E Networks, the Indian cloud provider used for the GPU rentals |
+| fp32 | 32-bit floating point |
+| GSM8K | Grade School Math 8K benchmark |
+| H100 | NVIDIA H100 data-centre GPU (80 GB) |
+| INR | Indian rupees |
+| KV | key-value (the attention cache) |
+| L4 | NVIDIA L4 data-centre GPU (24 GB) |
+| LM | language model |
+| LoRA | low-rank adaptation (trains small added matrices instead of all weights) |
+| LR | learning rate |
+| maj@k | majority vote over k samples |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| pass@1 | accuracy of one (greedy) answer per problem |
+| pass@k | probability that at least one of k samples is right (unbiased estimator) |
+| PEFT | parameter-efficient fine-tuning; Hugging Face's library for LoRA |
+| R1 | DeepSeek-R1, the model whose reasoning traces the SFT data comes from |
+| RFT | rejection-sampling fine-tuning; stage 2, fine-tuning on the model's own answers that the checker marked correct |
+| RL | reinforcement learning |
+| RTX | NVIDIA's consumer GPU line (the laptop's RTX 4060, 8 GB) |
+| SDPA | scaled dot-product attention |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
+| TIR | E2E Networks' AI platform (notebook nodes with a GPU) |
+| TRL | Hugging Face's Transformer Reinforcement Learning library (the GRPO trainer) |
+| USD | US dollars |
+| vLLM | the inference engine used for sampling and evaluation |
+| YAML | a configuration file format |

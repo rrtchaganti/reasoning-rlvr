@@ -72,3 +72,45 @@ blog post work for now").
   21,750 rented, about 42 laptop GPU-hours.
 - **The resume** (`../resume_reasoning_rlvr.md`, outside the repo) is being updated by the user's
   forked session, so this session left it alone.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-009 | Experiment, phase 3: Solve-rate distribution of the SFT policy on its training prompts (status: done: sampled at a 2,048 cap, see deviation). Entry in `experiments.md`. |
+| EXP-011 | Experiment, phase 3: A second RFT iteration from `rft` (status: dropped). Entry in `experiments.md`. |
+| EXP-014b | Experiment, phase 4: Ablation A2: dynamic sampling (and clip-higher) (status: done: falsifier fired). Entry in `experiments.md`. |
+| EXP-024 | Experiment, phase 7: Reproduction from a fresh clone: the Qwen3-1.7B-Base greedy table (status: done: hypothesis held, falsifier did not fire). Entry in `experiments.md`. |
+| P7-01 | Evidence claim, Phase 7: a fresh clone reproduces the base-model table bit for bit. File `outputs/reports/evidence/P7-01.md`. |
+| W1 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: README final pass |
+| W2 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: the one chart (D6) |
+| W3 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: the two-page interview packet |
+| W4 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: paper-defence notes |
+| W5 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: drills |
+| W6 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: derivations tied to plots |
+| W7 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: review of the registry, ledger and incident log |
+| W8 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: the reproduction check (EXP-024; done 24 Oct 2026: 11,216 of 11,216 completions identical) |
+| W9 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: `PLAN.md` deliverables table |
+| W10 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: resume entry |
+| W11 | Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 work item in `docs/phase-7-plan.md`: Phase 7 journal, engineering notes, PR, tag `phase-7` |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| CUDA | NVIDIA's GPU programming platform |
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| INR | Indian rupees |
+| PR | pull request |
+| UTC | Coordinated Universal Time |
+| WSL | Windows Subsystem for Linux |
+| YAML | a configuration file format |

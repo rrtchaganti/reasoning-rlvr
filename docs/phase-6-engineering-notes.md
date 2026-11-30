@@ -57,3 +57,27 @@ Branch `phase-5b-dev`; run 22-23 Oct 2026 on the laptop's CPU, no GPU. Results:
    solution after boxing the answer; the box is at the end of the first cycle.
 5. *What would you measure next?* Paraphrase-robust loop detection (embedding similarity between
    paragraphs), and the same analysis on sampled completions.
+
+<!-- short-forms-key: generated, everything above this line is unchanged -->
+
+---
+
+## Key to short forms
+
+Added 30 Nov 2026 as a reading aid; nothing above this section was changed. Terms are defined in [`GLOSSARY.md`](../GLOSSARY.md), experiments in [`experiments.md`](../experiments.md), and claim IDs in [`outputs/reports/evidence/`](../outputs/reports/evidence/README.md).
+
+**IDs used in this document**
+
+| short form | what it refers to |
+|---|---|
+| EXP-023 | Experiment, phase 6: The traces: what a loop is, where it starts, and what GRPO removed (status: done: clauses 2 and 5 held, 1 and 4 half, 3 failed on GSM8K as stated; neither falsifier's reading follows). Entry in `experiments.md`. |
+
+**Abbreviations used in this document**
+
+| short form | stands for |
+|---|---|
+| GRPO | Group Relative Policy Optimization; stage 3, RL with a correct/incorrect reward |
+| GSM8K | Grade School Math 8K benchmark |
+| KS | Kolmogorov-Smirnov (a test comparing two distributions) |
+| MATH-500 | the 500-problem subset of the MATH test split |
+| SFT | supervised fine-tuning; stage 1, training on DeepSeek-R1 reasoning traces |
